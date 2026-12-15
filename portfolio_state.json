@@ -1,17 +1,17 @@
 {
   "meta": {
     "starting_capital": 241228,
-    "last_updated": "2026-12-15T09:45:58.685690-05:00",
+    "last_updated": "2026-12-15T09:55:15.738215-05:00",
     "last_trading_day": "2026-12-15",
     "total_sessions": 100,
     "regime": "STRONG_BEAR",
     "vix": 15.32,
     "spy_price": 756.48,
-    "spy_ytd_return": -7.48,
-    "portfolio_value": 238852.31,
+    "spy_ytd_return": -7.61,
+    "portfolio_value": 238835.55,
     "cash": 226025.03,
-    "cumulative_return_pct": -76.11,
-    "alpha_vs_spy": -68.63,
+    "cumulative_return_pct": -76.12,
+    "alpha_vs_spy": -68.51,
     "circuit_breaker_active": false,
     "daily_high_watermark": 241228
   },
@@ -1833,27 +1833,17 @@
     },
     {
       "date": "2026-12-15",
-      "portfolio_value": 238852.31,
-      "daily_pnl": -3.06,
-      "cumulative_return": -76.11,
-      "spy_return": -7.48,
-      "alpha": -68.63,
+      "portfolio_value": 238835.55,
+      "daily_pnl": -16.76,
+      "cumulative_return": -76.12,
+      "spy_return": -7.61,
+      "alpha": -68.51,
       "regime": "STRONG_BEAR",
       "num_positions": 3,
       "cash": 226025.03
     }
   ],
   "agent_decision_log": [
-    {
-      "timestamp": "2026-09-18T15:05:45.486524-04:00",
-      "regime": "NEUTRAL",
-      "regime_score": 1,
-      "portfolio_value": 239225.47,
-      "cash": 218494.98,
-      "actions_taken": 0,
-      "commentary": "API error: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CfBRjutpQHqXUirJdJ7qE'}",
-      "risk_notes": ""
-    },
     {
       "timestamp": "2026-09-18T15:26:47.056879-04:00",
       "regime": "NEUTRAL",
@@ -3839,6 +3829,16 @@
       "regime": "STRONG_BEAR",
       "regime_score": -5,
       "portfolio_value": 238852.31,
+      "cash": 226025.03,
+      "actions_taken": 0,
+      "commentary": "No new positions. Regime STRONG_BEAR prevents new entries.",
+      "risk_notes": ""
+    },
+    {
+      "timestamp": "2026-12-15T09:55:13.874725-05:00",
+      "regime": "STRONG_BEAR",
+      "regime_score": -5,
+      "portfolio_value": 238835.55,
       "cash": 226025.03,
       "actions_taken": 0,
       "commentary": "No new positions. Regime STRONG_BEAR prevents new entries.",
