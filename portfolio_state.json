@@ -1,14 +1,14 @@
 {
   "meta": {
     "starting_capital": 241228,
-    "last_updated": "2026-12-17T14:09:36.799495-05:00",
+    "last_updated": "2026-12-17T14:37:50.284687-05:00",
     "last_trading_day": "2026-12-17",
     "total_sessions": 101,
     "regime": "STRONG_BEAR",
     "vix": 15.32,
     "spy_price": 756.48,
-    "spy_ytd_return": -5.28,
-    "portfolio_value": 239030.06,
+    "spy_ytd_return": -5.29,
+    "portfolio_value": 239033.16,
     "cash": 226025.03,
     "cumulative_return_pct": -76.1,
     "alpha_vs_spy": -70.81,
@@ -1844,10 +1844,10 @@
     },
     {
       "date": "2026-12-17",
-      "portfolio_value": 239030.06,
-      "daily_pnl": -5.78,
+      "portfolio_value": 239033.16,
+      "daily_pnl": 3.1,
       "cumulative_return": -76.1,
-      "spy_return": -5.28,
+      "spy_return": -5.29,
       "alpha": -70.81,
       "regime": "STRONG_BEAR",
       "num_positions": 3,
@@ -1855,16 +1855,6 @@
     }
   ],
   "agent_decision_log": [
-    {
-      "timestamp": "2026-09-21T14:52:48.108091-04:00",
-      "regime": "BULL",
-      "regime_score": 3,
-      "portfolio_value": 239538.04,
-      "cash": 218494.98,
-      "actions_taken": 0,
-      "commentary": "API error: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CfH6BN1M2eZj8XPvUW9Cd'}",
-      "risk_notes": ""
-    },
     {
       "timestamp": "2026-09-21T15:02:22.910868-04:00",
       "regime": "BULL",
@@ -3850,6 +3840,16 @@
       "regime": "STRONG_BEAR",
       "regime_score": -5,
       "portfolio_value": 239030.06,
+      "cash": 226025.03,
+      "actions_taken": 0,
+      "commentary": "No new positions. Regime STRONG_BEAR prevents new entries.",
+      "risk_notes": ""
+    },
+    {
+      "timestamp": "2026-12-17T14:37:47.623116-05:00",
+      "regime": "STRONG_BEAR",
+      "regime_score": -5,
+      "portfolio_value": 239033.16,
       "cash": 226025.03,
       "actions_taken": 0,
       "commentary": "No new positions. Regime STRONG_BEAR prevents new entries.",
