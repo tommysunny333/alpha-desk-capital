@@ -1,17 +1,17 @@
 {
   "meta": {
     "starting_capital": 241228,
-    "last_updated": "2026-12-23T15:01:29.014237-05:00",
+    "last_updated": "2026-12-23T15:30:03.248887-05:00",
     "last_trading_day": "2026-12-23",
     "total_sessions": 104,
     "regime": "NEUTRAL",
     "vix": 15.32,
     "spy_price": 756.48,
-    "spy_ytd_return": -3.13,
-    "portfolio_value": 239350.23,
+    "spy_ytd_return": -3.09,
+    "portfolio_value": 239354.84,
     "cash": 226025.03,
     "cumulative_return_pct": -76.06,
-    "alpha_vs_spy": -72.93,
+    "alpha_vs_spy": -72.97,
     "circuit_breaker_active": false,
     "daily_high_watermark": 241228
   },
@@ -1877,27 +1877,17 @@
     },
     {
       "date": "2026-12-23",
-      "portfolio_value": 239350.23,
-      "daily_pnl": -1.9,
+      "portfolio_value": 239354.84,
+      "daily_pnl": 4.61,
       "cumulative_return": -76.06,
-      "spy_return": -3.13,
-      "alpha": -72.93,
+      "spy_return": -3.09,
+      "alpha": -72.97,
       "regime": "NEUTRAL",
       "num_positions": 3,
       "cash": 226025.03
     }
   ],
   "agent_decision_log": [
-    {
-      "timestamp": "2026-09-24T14:09:34.994559-04:00",
-      "regime": "NEUTRAL",
-      "regime_score": 1,
-      "portfolio_value": 239413.13,
-      "cash": 218494.98,
-      "actions_taken": 0,
-      "commentary": "API error: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CfNiJvyt2wtJwLd74nmq6'}",
-      "risk_notes": ""
-    },
     {
       "timestamp": "2026-09-24T14:29:14.211961-04:00",
       "regime": "NEUTRAL",
@@ -3886,6 +3876,16 @@
       "cash": 226025.03,
       "actions_taken": 0,
       "commentary": "API error: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiKFe7DZer95MY5QjCW4S, path: /v1/messages, type: invalid_request_error)",
+      "risk_notes": ""
+    },
+    {
+      "timestamp": "2026-12-23T15:30:00.463456-05:00",
+      "regime": "NEUTRAL",
+      "regime_score": -1,
+      "portfolio_value": 239354.84,
+      "cash": 226025.03,
+      "actions_taken": 0,
+      "commentary": "API error: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiKHpUF7wH6a9fHMBi6TD, path: /v1/messages, type: invalid_request_error)",
       "risk_notes": ""
     }
   ]
