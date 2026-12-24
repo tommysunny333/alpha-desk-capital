@@ -1,7 +1,7 @@
 {
   "meta": {
     "starting_capital": 241228,
-    "last_updated": "2026-12-24T14:38:24.424744-05:00",
+    "last_updated": "2026-12-24T14:46:01.888550-05:00",
     "last_trading_day": "2026-12-24",
     "total_sessions": 105,
     "regime": "STRONG_BULL",
@@ -1889,7 +1889,7 @@
     {
       "date": "2026-12-24",
       "portfolio_value": 239468.21,
-      "daily_pnl": 95.27,
+      "daily_pnl": 0.0,
       "cumulative_return": -76.05,
       "spy_return": -2.27,
       "alpha": -73.78,
@@ -1899,16 +1899,6 @@
     }
   ],
   "agent_decision_log": [
-    {
-      "timestamp": "2026-09-24T15:54:35.306490-04:00",
-      "regime": "NEUTRAL",
-      "regime_score": 1,
-      "portfolio_value": 239439.69,
-      "cash": 218494.98,
-      "actions_taken": 0,
-      "commentary": "API error: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CfNrKMv13DuVMPPVbPsEZ'}",
-      "risk_notes": ""
-    },
     {
       "timestamp": "2026-09-24T16:02:38.954009-04:00",
       "regime": "NEUTRAL",
@@ -3897,6 +3887,16 @@
       "cash": 226025.03,
       "actions_taken": 0,
       "commentary": "API error: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiM7gxVrU763YusuaWBLM, path: /v1/messages, type: invalid_request_error)",
+      "risk_notes": ""
+    },
+    {
+      "timestamp": "2026-12-24T14:45:58.793725-05:00",
+      "regime": "STRONG_BULL",
+      "regime_score": 5,
+      "portfolio_value": 239468.21,
+      "cash": 226025.03,
+      "actions_taken": 0,
+      "commentary": "API error: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiM8GgiXYBDnyazwFSGLc, path: /v1/messages, type: invalid_request_error)",
       "risk_notes": ""
     }
   ]
